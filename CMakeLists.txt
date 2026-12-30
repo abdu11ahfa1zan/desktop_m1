@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.20)
+project(deskicons LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(Qt6 REQUIRED COMPONENTS Widgets)
+find_package(LayerShellQt REQUIRED)
+add_executable(deskicons main.cpp)
+target_link_libraries(deskicons PRIVATE Qt6::Widgets LayerShellQt::Interface)
+install(TARGETS deskicons DESTINATION bin)

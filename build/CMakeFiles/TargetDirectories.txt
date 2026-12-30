@@ -1,0 +1,7 @@
+/home/baa/desktop-icons/build/CMakeFiles/deskicons.dir
+/home/baa/desktop-icons/build/CMakeFiles/edit_cache.dir
+/home/baa/desktop-icons/build/CMakeFiles/rebuild_cache.dir
+/home/baa/desktop-icons/build/CMakeFiles/list_install_components.dir
+/home/baa/desktop-icons/build/CMakeFiles/install.dir
+/home/baa/desktop-icons/build/CMakeFiles/install/local.dir
+/home/baa/desktop-icons/build/CMakeFiles/install/strip.dir
